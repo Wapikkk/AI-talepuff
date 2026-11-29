@@ -8,8 +8,8 @@ class LLMError(RuntimeError):
 
 @dataclass(frozen=True)
 class GenerationParams:
-    temperature: float = 0.7
-    repeat_penalty: float | None = 1.0
+    temperature: float = 0.8
+    repeat_penalty: float | None = 1.1
 
 
 @dataclass(frozen=True)
